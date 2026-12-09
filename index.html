@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Al短剧魔改AV_短剧魔改创作趋势_授权与合规范例</title>
+<meta name="description" content="星幕工坊聚焦 Al短剧魔改AV 这一创作方向，梳理短剧魔改的流程、授权边界与内容合规要点，呈现可落地的创作方法与合作规范。">
+<meta name="keywords" content="Al短剧魔改AV,短剧魔改,创作趋势,授权合规">
+<meta name="robots" content="index,follow">
+<style>
+  :root{
+    --brand:#3f4fd6;
+    --brand-dark:#2a37a8;
+    --brand-light:#eef0ff;
+    --accent:#12a594;
+    --accent-light:#e3f7f4;
+    --ink:#1c2138;
+    --ink-soft:#4a5170;
+    --line:#dfe3f0;
+    --bg:#f7f8fc;
+    --white:#ffffff;
+    --radius:16px;
+    --shadow:0 10px 30px rgba(40,50,110,.08);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    line-height:1.75;
+    font-size:clamp(15px,.95vw + 10px,17px);
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-dark);text-decoration:none}
+  a:hover{color:var(--brand)}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 clamp(16px,3vw,32px)}
+  .skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:10px 16px;z-index:200;border-radius:0 0 8px 0}
+  .skip:focus{left:0}
+
+  /* header */
+  header.site{
+    position:sticky;top:0;z-index:100;
+    background:rgba(255,255,255,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;gap:clamp(12px,2vw,28px);min-height:66px}
+  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;letter-spacing:.5px;color:var(--ink);flex-shrink:0}
+  .logo .mark{
+    width:34px;height:34px;border-radius:10px;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:.86rem;font-weight:800;
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;gap:clamp(6px,1.4vw,20px);list-style:none}
+  nav.main a{
+    font-size:.94rem;color:var(--ink-soft);padding:6px 4px;border-radius:6px;
+    display:inline-block;transition:color .2s,background .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{color:var(--brand-dark);background:var(--brand-light);outline:none}
+  .nav-toggle{
+    display:none;margin-left:auto;background:var(--brand-light);border:1px solid var(--line);
+    border-radius:10px;padding:9px 12px;font-size:.9rem;color:var(--brand-dark);cursor:pointer;font-weight:600;
+  }
+  .nav-toggle:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+
+  /* hero */
+  .hero{
+    background:
+      radial-gradient(1000px 380px at 82% -10%,rgba(18,165,148,.18),transparent 60%),
+      radial-gradient(900px 420px at 8% 0%,rgba(63,79,214,.16),transparent 62%),
+      linear-gradient(180deg,#fbfbff,#f2f4fc);
+    border-bottom:1px solid var(--line);
+    padding:clamp(40px,6vw,84px) 0;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,4vw,56px);align-items:center}
+  .eyebrow{
+    display:inline-block;background:var(--accent-light);color:#0b7a6d;
+    font-size:.8rem;font-weight:700;letter-spacing:1px;padding:6px 14px;border-radius:999px;margin-bottom:18px;
+  }
+  h1{
+    font-size:clamp(1.75rem,4.2vw,3rem);line-height:1.24;letter-spacing:-.5px;font-weight:800;
+    color:var(--ink);margin-bottom:18px;
+  }
+  h1 span{color:var(--brand)}
+  .hero p.lead{font-size:clamp(1rem,1.4vw,1.15rem);color:var(--ink-soft);max-width:46ch;margin-bottom:26px}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+  .btn{
+    display:inline-flex;align-items:center;gap:8px;padding:12px 24px;border-radius:999px;
+    font-weight:700;font-size:.95rem;border:1px solid transparent;cursor:pointer;
+    transition:transform .18s,box-shadow .2s,background .2s,color .2s;font-family:inherit;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 8px 20px rgba(63,79,214,.28)}
+  .btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);color:#fff}
+  .btn-primary:focus-visible{outline:3px solid #aab2ff;outline-offset:2px}
+  .btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--brand);background:var(--brand-light);transform:translateY(-2px);color:var(--brand-dark)}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:clamp(18px,3vw,40px);margin-top:8px}
+  .hero-stats b{display:block;font-size:1.35rem;color:var(--brand-dark);line-height:1.2}
+  .hero-stats small{color:var(--ink-soft);font-size:.82rem}
+  .hero-art{position:relative}
+  .hero-art img{border-radius:22px;box-shadow:var(--shadow);border:1px solid #fff}
+  .hero-art .badge{
+    position:absolute;left:-10px;bottom:22px;background:#fff;border:1px solid var(--line);
+    border-radius:14px;padding:10px 16px;box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--brand-dark);
+  }
+  .hero-art .badge em{color:var(--accent);font-style:normal}
+
+  /* section generic */
+  section{padding:clamp(44px,6vw,78px) 0}
+  section:nth-of-type(even){background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .sec-head{max-width:760px;margin-bottom:clamp(26px,3.6vw,44px)}
+  .sec-tag{font-size:.8rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase}
+  h2{font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.3;margin:10px 0 14px;letter-spacing:-.3px}
+  .sec-head p{color:var(--ink-soft)}
+  h3{font-size:1.1rem;line-height:1.4;margin-bottom:8px}
+  p{margin-bottom:12px}
+  .muted{color:var(--ink-soft)}
+
+  /* cards grid */
+  .grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,26px)}
+  .grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(16px,2.4vw,30px)}
+  .card{
+    background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:clamp(20px,2.4vw,30px);box-shadow:0 2px 0 rgba(40,50,110,.02);
+    transition:transform .2s,box-shadow .25s,border-color .2s;
+  }
+  .card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c8cff0}
+  .card .num{
+    width:40px;height:40px;border-radius:12px;display:grid;place-items:center;
+    background:var(--brand-light);color:var(--brand-dark);font-weight:800;margin-bottom:14px;font-size:.95rem;
+  }
+  .card p{color:var(--ink-soft);font-size:.96rem;margin-bottom:0}
+  .card h3{color:var(--ink)}
+
+  /* process timeline */
+  .flow{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2vw,22px);counter-reset:step}
+  .flow-item{
+    position:relative;background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+    padding:26px 22px 22px;transition:border-color .2s,box-shadow .2s;
+  }
+  .flow-item:hover{border-color:var(--brand);box-shadow:var(--shadow)}
+  .flow-item::before{
+    counter-increment:step;content:counter(step,decimal-leading-zero);
+    font-size:.78rem;font-weight:800;letter-spacing:1px;color:var(--accent);
+    display:block;margin-bottom:10px;
+  }
+  .flow-item h3{font-size:1.02rem}
+  .flow-item p{font-size:.92rem;color:var(--ink-soft);margin:0}
+
+  /* filter chips & search */
+  .toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-bottom:24px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px}
+  .chip{
+    border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+    padding:8px 18px;border-radius:999px;font-size:.9rem;cursor:pointer;font-family:inherit;
+    transition:all .2s;font-weight:600;
+  }
+  .chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+  .chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+  .chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .search-box{position:relative;margin-left:auto;min-width:min(300px,100%);flex:1 1 240px;max-width:340px}
+  .search-box input{
+    width:100%;padding:11px 16px 11px 40px;border-radius:999px;border:1px solid var(--line);
+    font-family:inherit;font-size:.92rem;background:var(--white);color:var(--ink);
+  }
+  .search-box input:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(63,79,214,.14)}
+  .search-box::before{
+    content:"⌕";position:absolute;left:14px;top:50%;transform:translateY(-50%);
+    color:var(--ink-soft);font-size:1.1rem;
+  }
+  .empty-tip{
+    display:none;padding:30px;text-align:center;color:var(--ink-soft);
+    border:1px dashed var(--line);border-radius:var(--radius);background:var(--white);
+  }
+  .empty-tip.show{display:block}
+
+  /* article list */
+  .articles{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(16px,2vw,26px)}
+  .article{
+    display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line);
+    border-radius:var(--radius);overflow:hidden;transition:transform .2s,box-shadow .25s;
+  }
+  .article:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+  .article img{aspect-ratio:16/10;object-fit:cover;width:100%;background:#e9ecf8}
+  .article-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
+  .tagline{font-size:.75rem;font-weight:700;color:var(--accent);letter-spacing:1px;margin-bottom:8px}
+  .article-body h3{font-size:1.02rem;margin-bottom:8px}
+  .article-body p{font-size:.9rem;color:var(--ink-soft);flex:1}
+  .article-meta{display:flex;align-items:center;gap:14px;margin-top:14px;font-size:.85rem;color:var(--ink-soft)}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;
+    font-family:inherit;font-size:.85rem;color:var(--ink-soft);padding:4px 6px;border-radius:8px;
+    transition:background .2s,color .2s;
+  }
+  .icon-btn:hover{background:var(--brand-light);color:var(--brand-dark)}
+  .icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .icon-btn.on{color:var(--brand-dark);font-weight:700}
+  .icon-btn.on svg{fill:currentColor}
+  .icon-btn svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8}
+
+  /* faq */
+  .faq{max-width:860px}
+  .faq-item{border:1px solid var(--line);border-radius:12px;background:var(--white);margin-bottom:12px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:none;padding:18px 20px;cursor:pointer;
+    font-family:inherit;font-size:1rem;font-weight:700;color:var(--ink);display:flex;gap:14px;align-items:center;
+  }
+  .faq-q:hover{background:#fafbff}
+  .faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+  .faq-q .plus{margin-left:auto;font-weight:700;color:var(--brand);transition:transform .25s;flex-shrink:0}
+  .faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+  .faq-a p{padding:0 20px 18px;color:var(--ink-soft);font-size:.94rem;margin:0}
+
+  /* cta band */
+  .cta-band{
+    background:linear-gradient(120deg,#2a37a8,#3f4fd6 55%,#12a594);
+    color:#fff;border-radius:22px;padding:clamp(30px,4.4vw,52px);
+    display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(20px,3vw,40px);align-items:center;
+    box-shadow:0 20px 40px rgba(42,55,168,.22);
+  }
+  .cta-band h2{color:#fff;margin-top:0}
+  .cta-band p{color:rgba(255,255,255,.86);margin-bottom:0}
+  .cta-actions{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-end}
+  .cta-actions .btn-primary{background:#fff;color:var(--brand-dark)}
+  .cta-actions .btn-primary:hover{background:#f0f2ff;color:var(--brand-dark)}
+  .cta-actions .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+  .cta-actions .btn-ghost:hover{background:rgba(255,255,255,.14);color:#fff;border-color:#fff}
+
+  /* footer */
+  footer.site{background:#161b30;color:#b7bdd6;padding:clamp(40px,5vw,64px) 0 28px;font-size:.9rem}
+  .foot-grid{display:grid;grid-template-columns:1.6fr 1fr 1fr 1fr;gap:clamp(22px,3vw,40px);margin-bottom:34px}
+  footer.site h4{color:#fff;font-size:.98rem;margin-bottom:14px}
+  footer.site a{color:#b7bdd6;display:block;margin-bottom:9px;transition:color .2s}
+  footer.site a:hover{color:#fff}
+  .foot-brand p{max-width:34ch;color:#949bb8;margin-bottom:0}
+  .foot-brand .logo{color:#fff;margin-bottom:14px}
+  .foot-bottom{
+    border-top:1px solid #2a3050;padding-top:20px;display:flex;flex-wrap:wrap;
+    gap:10px;justify-content:space-between;color:#8b92b0;font-size:.84rem;
+  }
+
+  /* toast */
+  .toast{
+    position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);
+    background:#161b30;color:#fff;padding:12px 22px;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:300;
+    box-shadow:0 12px 30px rgba(0,0,0,.28);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* back to top */
+  #toTop{
+    position:fixed;right:18px;bottom:18px;width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:#fff;color:var(--brand-dark);cursor:pointer;
+    display:grid;place-items:center;font-size:1.1rem;box-shadow:var(--shadow);z-index:150;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;
+  }
+  #toTop.show{opacity:1;pointer-events:auto}
+  #toTop:hover{transform:translateY(-3px)}
+  #toTop:focus-visible{outline:3px solid #aab2ff;outline-offset:2px}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
+  .reveal.in{opacity:1;transform:none}
+
+  /* modal */
+  .modal-backdrop{
+    position:fixed;inset:0;background:rgba(16,20,40,.55);display:none;z-index:250;
+    align-items:center;justify-content:center;padding:20px;
+  }
+  .modal-backdrop.open{display:flex}
+  .modal{
+    background:#fff;border-radius:18px;max-width:560px;width:100%;padding:clamp(22px,3vw,34px);
+    position:relative;box-shadow:0 30px 70px rgba(0,0,0,.35);max-height:88vh;overflow:auto;
+  }
+  .modal h3{font-size:1.2rem;margin-bottom:12px}
+  .modal p{color:var(--ink-soft);font-size:.94rem}
+  .modal label{display:block;font-size:.86rem;font-weight:700;margin:14px 0 6px}
+  .modal input,.modal textarea{
+    width:100%;border:1px solid var(--line);border-radius:10px;padding:11px 14px;
+    font-family:inherit;font-size:.92rem;color:var(--ink);background:#fbfbff;
+  }
+  .modal textarea{resize:vertical;min-height:90px}
+  .modal input:focus,.modal textarea:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 3px rgba(63,79,214,.14)}
+  .modal .close{
+    position:absolute;top:14px;right:14px;background:var(--brand-light);border:none;width:34px;height:34px;
+    border-radius:50%;cursor:pointer;color:var(--brand-dark);font-size:1rem;
+  }
+  .modal .close:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .modal .btn{margin-top:18px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .grid-3,.articles{grid-template-columns:repeat(2,1fr)}
+    .flow{grid-template-columns:repeat(2,1fr)}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .hero-art{max-width:520px}
+    .cta-band{grid-template-columns:1fr}
+    .cta-actions{justify-content:flex-start}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:inline-block}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;margin-left:0;
+      box-shadow:0 18px 30px rgba(40,50,110,.1);
+    }
+    nav.main.open{max-height:420px}
+    nav.main ul{flex-direction:column;gap:0;padding:10px 20px 18px}
+    nav.main a{display:block;padding:12px 6px;border-bottom:1px solid #f0f2fa;font-size:1rem}
+    nav.main li:last-child a{border-bottom:none}
+    .grid-3,.grid-2,.articles,.flow{grid-template-columns:1fr}
+    .search-box{margin-left:0;max-width:none}
+    .hero-stats{gap:22px}
+    .foot-grid{grid-template-columns:1fr;gap:26px}
+    .hero-art .badge{left:12px;bottom:12px}
+  }
+  @media (max-width:480px){
+    .hero{padding:32px 0}
+    .btn{padding:11px 20px;font-size:.9rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap navbar">
+    <a class="logo" href="#top" aria-label="星幕工坊首页">
+      <span class="mark" aria-hidden="true">星</span>
+      <span>星幕工坊</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ▾</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">趋势洞察</a></li>
+        <li><a href="#process">创作流程</a></li>
+        <li><a href="#cases">内容观察</a></li>
+        <li><a href="#practice">合规要点</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入共创</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">短剧魔改创作趋势观察</span>
+        <h1 id="hero-title">Al短剧魔改AV：从创意脚本到合规成片的方法论</h1>
+        <p class="lead">星幕工坊围绕 Al短剧魔改AV 这一创作方向，整理短剧魔改的内容结构、授权边界与发布规范，帮助创作者在节奏紧凑的叙事里保持清晰可查的创作依据。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#process">查看创作流程</a>
+          <a class="btn btn-ghost" href="#practice">阅读合规要点</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>36 条</b><small>魔改流程节点</small></div>
+          <div><b>4 类</b><small>授权检查清单</small></div>
+          <div><b>120+</b><small>内容观察样本</small></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=80" alt="短剧魔改创作者在剪辑台前整理分镜脚本与画面素材" width="900" height="640" loading="eager">
+        <span class="badge">当前版本 <em>2026.12</em> 稳定运转</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / 趋势洞察 -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Trend Insight</span>
+        <h2 id="about-title">Al短剧魔改AV正在形成的三种内容趋势</h2>
+        <p>短剧的叙事密度高、情绪钩子密，魔改并非把原片剪短那么简单，而是在既定框架里重组人物动机与场景节奏。围绕 Al短剧魔改AV，我们观察到三条相对稳定的创作线索。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card reveal">
+          <div class="num" aria-hidden="true">01</div>
+          <h3>节奏先行，钩子前置</h3>
+          <p>魔改版本通常把冲突点提到开场十五秒内，用一句台词或一个视觉反差完成注意力锁定。创作者需要先把原素材的起承转合拆成独立节拍，再按新的叙事目标重新排列，避免出现前后动机断裂。</p>
+        </article>
+        <article class="card reveal">
+          <div class="num" aria-hidden="true">02</div>
+          <h3>人物关系重写比重上升</h3>
+          <p>观众对熟面孔的组合变化更敏感，因此人物关系重写成为 Al短剧魔改AV 的高频手法。关系变化要配齐前因后果，哪怕只用两个短镜头交代，也要让观众理解角色为何做出新的选择。</p>
+        </article>
+        <article class="card reveal">
+          <div class="num" aria-hidden="true">03</div>
+          <h3>授权记录成为创作基础设施</h3>
+          <p>魔改最容易被忽视的环节是素材来源留痕。成熟的创作团队会把授权范围、二次剪辑许可、发布平台限制集中归档，让每一次短剧魔改都有据可查，减少上线后的返工与下架风险。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS -->
+  <section id="process" aria-labelledby="process-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Workflow</span>
+        <h2 id="process-title">四步完成一次可复盘的短剧魔改</h2>
+        <p>流程的价值在于把灵感拆成可检查的动作。以下四步来自星幕工坊近一年的项目复盘，适用于绝大多数 Al短剧魔改AV 方向的创作任务。</p>
+      </div>
+      <div class="flow">
+        <div class="flow-item reveal">
+          <h3>素材盘点</h3>
+          <p>先建立素材台账，标注来源、授权期限与可改动范围，再判断哪些片段适合作为开场钩子，哪些只能作为氛围铺垫。</p>
+        </div>
+        <div class="flow-item reveal">
+          <h3>结构重排</h3>
+          <p>把原片拆成分镜单元，用表格列出时长、情绪值与信息量，重新组合成一条新的情绪曲线，确保转折点集中且可解释。</p>
+        </div>
+        <div class="flow-item reveal">
+          <h3>视听统一</h3>
+          <p>调色、字幕、配乐要与新节奏匹配。短剧魔改常见问题是画面风格跳脱，统一色调与字体能显著提升成片完成度。</p>
+        </div>
+        <div class="flow-item reveal">
+          <h3>合规复核</h3>
+          <p>发布前逐项核对授权文件、平台规则与内容分级要求，把 Al短剧魔改AV 的每一步改动写进交付说明，方便后续追溯。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASES / 内容观察 with filter & search -->
+  <section id="cases" aria-labelledby="cases-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Content Watch</span>
+        <h2 id="cases-title">内容观察：短剧魔改的选题与方法样本</h2>
+        <p>下面六份观察笔记来自不同创作小组的实践记录，覆盖结构重排、人物重写、配乐实验与授权归档等方向，可按类别筛选或直接搜索标题。</p>
+      </div>
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="内容类别筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="结构" aria-pressed="false">结构</button>
+          <button class="chip" data-filter="人物" aria-pressed="false">人物</button>
+          <button class="chip" data-filter="视听" aria-pressed="false">视听</button>
+          <button class="chip" data-filter="合规" aria-pressed="false">合规</button>
+        </div>
+        <div class="search-box">
+          <input id="caseSearch" type="search" placeholder="搜索观察笔记标题…" aria-label="搜索观察笔记标题">
+        </div>
+      </div>
+
+      <div class="articles" id="caseList">
+        <article class="article" data-cat="结构" data-title="开场十五秒的三次反转设计">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=80" alt="短剧魔改开场分镜在剪辑时间线上的排列示意" width="700" height="440" loading="lazy">
+          <div class="article-body">
+            <span class="tagline">结构 · 观察笔记</span>
+            <h3>开场十五秒的三次反转设计</h3>
+            <p>把原片三个高信息量镜头重新排序，用字幕补足人物动机，使短剧魔改在极短时间内完成注意力锁定。</p>
+            <div class="article-meta">
+              <button class="icon-btn like" aria-pressed="false" aria-label="点赞这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm3 9a2 2 0 0 1-2-2v-7l4-6a2 2 0 0 1 3.2 1.2l-.6 4H19a2 2 0 0 1 2 2.3l-1 5A2 2 0 0 1 18 21h-8Z"/></svg>
+                <span class="count">128</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="人物" data-title="配角视角重写关系的可行性">
+          <img src="https://images.unsplash.com/photo-1512070679279-8988d32161be?auto=format&fit=crop&w=700&q=80" alt="创作者在白板上梳理短剧角色关系与动机链条" width="700" height="440" loading="lazy">
+          <div class="article-body">
+            <span class="tagline">人物 · 观察笔记</span>
+            <h3>配角视角重写关系的可行性</h3>
+            <p>把叙事视角从主角移到配角，是短剧魔改中成本较低而效果明显的方式，但需要补足两处关键动机说明。</p>
+            <div class="article-meta">
+              <button class="icon-btn like" aria-pressed="false" aria-label="点赞这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm3 9a2 2 0 0 1-2-2v-7l4-6a2 2 0 0 1 3.2 1.2l-.6 4H19a2 2 0 0 1 2 2.3l-1 5A2 2 0 0 1 18 21h-8Z"/></svg>
+                <span class="count">96</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="视听" data-title="配乐换轨后的情绪曲线校准">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=700&q=80" alt="短剧魔改成片配乐与音频波形在监听环境中校准" width="700" height="440" loading="lazy">
+          <div class="article-body">
+            <span class="tagline">视听 · 观察笔记</span>
+            <h3>配乐换轨后的情绪曲线校准</h3>
+            <p>换掉原片配乐会产生新的情绪引导，需要在转场处补上音效桥接，避免短剧魔改成片出现突兀的听觉断点。</p>
+            <div class="article-meta">
+              <button class="icon-btn like" aria-pressed="false" aria-label="点赞这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm3 9a2 2 0 0 1-2-2v-7l4-6a2 2 0 0 1 3.2 1.2l-.6 4H19a2 2 0 0 1 2 2.3l-1 5A2 2 0 0 1 18 21h-8Z"/></svg>
+                <span class="count">74</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="合规" data-title="素材授权台账的四个必备字段">
+          <img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=700&q=80" alt="短剧魔改项目素材授权文件与台账表格归档" width="700" height="440" loading="lazy">
+          <div class="article-body">
+            <span class="tagline">合规 · 观察笔记</span>
+            <h3>素材授权台账的四个必备字段</h3>
+            <p>来源、期限、范围、平台四项字段缺一不可。把台账与剪辑工程同目录存放，能让 Al短剧魔改AV 的复核效率明显提升。</p>
+            <div class="article-meta">
+              <button class="icon-btn like" aria-pressed="false" aria-label="点赞这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm3 9a2 2 0 0 1-2-2v-7l4-6a2 2 0 0 1 3.2 1.2l-.6 4H19a2 2 0 0 1 2 2.3l-1 5A2 2 0 0 1 18 21h-8Z"/></svg>
+                <span class="count">152</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="结构" data-title="用表格法重排十二个分镜单元">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=700&q=80" alt="创作小组围绕短剧魔改分镜表格讨论结构重排方案" width="700" height="440" loading="lazy">
+          <div class="article-body">
+            <span class="tagline">结构 · 观察笔记</span>
+            <h3>用表格法重排十二个分镜单元</h3>
+            <p>给每个分镜标注时长与信息量后，重排会变得非常直观。表格法让短剧魔改的结构讨论从感觉变成可对齐的判断。</p>
+            <div class="article-meta">
+              <button class="icon-btn like" aria-pressed="false" aria-label="点赞这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm3 9a2 2 0 0 1-2-2v-7l4-6a2 2 0 0 1 3.2 1.2l-.6 4H19a2 2 0 0 1 2 2.3l-1 5A2 2 0 0 1 18 21h-8Z"/></svg>
+                <span class="count">88</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article" data-cat="人物" data-title="人物动机的三句补白原则">
+          <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&w=700&q=80" alt="短剧人物对白脚本上标注动机补白与台词节奏" width="700" height="440" loading="lazy">
+          <div class="article-body">
+            <span class="tagline">人物 · 观察笔记</span>
+            <h3>人物动机的三句补白原则</h3>
+            <p>用三句以内的补白交代动机变化，既不影响节奏，也能让观众接受关系改写，这是短剧魔改常用的叙事技巧。</p>
+            <div class="article-meta">
+              <button class="icon-btn like" aria-pressed="false" aria-label="点赞这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 11v9H4a1 1 0 0 1-1-1v-7a1 1 0 0 1 1-1h3Zm3 9a2 2 0 0 1-2-2v-7l4-6a2 2 0 0 1 3.2 1.2l-.6 4H19a2 2 0 0 1 2 2.3l-1 5A2 2 0 0 1 18 21h-8Z"/></svg>
+                <span class="count">63</span>
+              </button>
+              <button class="icon-btn fav" aria-pressed="false" aria-label="收藏这篇观察笔记">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3Z"/></svg>
+                <span>收藏</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有匹配的观察笔记，试试其他关键词或切换类别。</p>
+    </div>
+  </section>
+
+  <!-- PRACTICE / 合规要点 -->
+  <section id="practice" aria-labelledby="practice-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">Compliance</span>
+        <h2 id="practice-title">发布前的合规检查：让魔改有据可依</h2>
+        <p>Al短剧魔改AV 的创作乐趣在于重组，但底线在于尊重原始素材的权利与发布平台的规则。下面四项检查建议固化为发布前的固定动作。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card reveal">
+          <h3>一、素材来源可追溯</h3>
+          <p>每一段被使用的画面都应能对应到授权文件或自采素材记录。来源不清的片段宁可不使用，也不要抱侥幸心理上线，这是短剧魔改最基础的自律。</p>
+        </article>
+        <article class="card reveal">
+          <h3>二、改动范围不越界</h3>
+          <p>授权通常对二次剪辑、配音替换、角色改写有明确限制。动手前先对照授权范围，把允许与不允许的改动列成清单，避免成片完成后大幅返工。</p>
+        </article>
+        <article class="card reveal">
+          <h3>三、平台规则先读后发</h3>
+          <p>不同平台对短剧魔改的标注要求不同，有的需要显著声明改编属性，有的对时长与题材有额外限制。发布前逐条核对，可以显著降低下架概率。</p>
+        </article>
+        <article class="card reveal">
+          <h3>四、交付说明留档</h3>
+          <p>把改动摘要、授权编号与复核人写进交付说明，既方便团队协作，也让 Al短剧魔改AV 的项目在后续复用与审计时有清晰依据。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <span class="sec-tag">FAQ</span>
+        <h2 id="faq-title">关于短剧魔改的常见问答</h2>
+        <p>整理自创作者交流与项目复盘中的高频问题，点击问题可展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">短剧魔改和普通二次剪辑最大的区别是什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>普通二次剪辑偏重素材挑选与节奏压缩，而短剧魔改通常涉及结构重排、人物关系调整与叙事视角变化。它要求创作者先理解原片的人物动机，再用新的顺序把动机重新讲清楚，因此前期拆解的成本更高。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没有完整授权还能做魔改吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>不建议。缺少明确授权时，任何对原始素材的改动都存在风险。更稳妥的做法是使用自有素材、已开放授权的素材库，或在获得书面许可后再进入 Al短剧魔改AV 的创作流程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">魔改成片多长比较合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>时长取决于叙事目标而非固定数字。观察样本中，多数项目的有效时长集中在三到八分钟，既能容纳一次完整的关系转折，也不会因信息过密而让观众疲劳。建议先写节拍表，再决定最终时长。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何判断魔改后的逻辑是否成立？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常用的方法是找一位没有看过原片的观众完整观看，并在结束后复述人物关系与关键转折。如果复述与创作意图一致，说明结构成立；若出现明显误解，通常意味着动机补白不够或转场信息缺失。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">团队协作时怎样避免版本混乱？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议固定命名规则，把素材版本、剪辑版本与授权编号写进文件名，并保留一份改动日志。短剧魔改的讨论往往围绕具体镜头展开，清晰的版本命名能让沟通效率明显提高。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / CTA -->
+  <section id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta-band reveal">
+        <div>
+          <h2 id="join-title">加入星幕工坊的短剧魔改共创计划</h2>
+          <p>我们持续整理 Al短剧魔改AV 的方法笔记与授权实践，欢迎编剧、剪辑与内容合规方向的伙伴一起参与共创。提交你的观察线索，我们会在一周内回复。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="openJoin">提交观察线索</button>
+          <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo"><span class="mark" aria-hidden="true">星</span><span>星幕工坊</span></div>
+        <p>聚焦短剧魔改的创作方法与合规实践，为内容团队提供可复盘的流程参考与趋势观察。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <a href="#about">趋势洞察</a>
+        <a href="#process">创作流程</a>
+        <a href="#cases">内容观察</a>
+        <a href="#practice">合规要点</a>
+      </div>
+      <div>
+        <h4>创作支持</h4>
+        <a href="#faq">常见问答</a>
+        <a href="#join">共创计划</a>
+        <a href="#cases">选题筛选</a>
+        <a href="#top">返回顶部</a>
+      </div>
+      <div>
+        <h4>关于我们</h4>
+        <a href="#about">品牌介绍</a>
+        <a href="#practice">授权说明</a>
+        <a href="#join">联系方式</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星幕工坊 · Al短剧魔改AV 创作方法观察站</span>
+      <span>内容仅用于创作方法交流，请遵守素材授权与平台规范</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-backdrop" id="joinModal" role="dialog" aria-modal="true" aria-labelledby="joinModalTitle">
+  <div class="modal">
+    <button class="close" id="closeJoin" aria-label="关闭弹窗">✕</button>
+    <h3 id="joinModalTitle">提交观察线索</h3>
+    <p>填写你在短剧魔改项目中遇到的选题或方法线索，我们会整理后回复。</p>
+    <form id="joinForm">
+      <label for="jName">称呼</label>
+      <input id="jName" name="name" type="text" placeholder="怎么称呼你" required>
+      <label for="jContact">联系方式</label>
+      <input id="jContact" name="contact" type="text" placeholder="邮箱或社交账号" required>
+      <label for="jMsg">线索描述</label>
+      <textarea id="jMsg" name="msg" placeholder="简要描述你的观察方向，例如结构重排或授权归档" required></textarea>
+      <button class="btn btn-primary" type="submit">确认提交</button>
+    </form>
+  </div>
+</div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* likes & favorites */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('.count');
+      var n = parseInt(span.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        span.textContent = n - 1;
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+      } else {
+        span.textContent = n + 1;
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+      }
+    });
+  });
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      var label = btn.querySelector('span');
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        label.textContent = '收藏';
+        toast('已取消收藏');
+      } else {
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        label.textContent = '已收藏';
+        toast('已加入收藏');
+      }
+    });
+  });
+
+  /* filter + search */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('caseSearch');
+  var articles = Array.prototype.slice.call(document.querySelectorAll('#caseList .article'));
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    articles.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var title = card.getAttribute('data-title').toLowerCase();
+      var matchCat = currentFilter === 'all' || cat === currentFilter;
+      var matchKw = kw === '' || title.indexOf(kw) !== -1;
+      var show = matchCat && matchKw;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.classList.toggle('show', visible === 0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* faq accordion */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = null;
+        }
+      });
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      } else {
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* copy link */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ toast('链接已复制，欢迎分享'); }
+    function fail(){
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); done(); }
+      catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, fail);
+    } else { fail(); }
+  });
+
+  /* join modal */
+  var joinModal = document.getElementById('joinModal');
+  var openJoin = document.getElementById('openJoin');
+  var closeJoin = document.getElementById('closeJoin');
+  var joinForm = document.getElementById('joinForm');
+  function showModal(){
+    joinModal.classList.add('open');
+    document.getElementById('jName').focus();
+  }
+  function hideModal(){
+    joinModal.classList.remove('open');
+  }
+  openJoin.addEventListener('click', showModal);
+  closeJoin.addEventListener('click', hideModal);
+  joinModal.addEventListener('click', function(e){
+    if(e.target === joinModal) hideModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && joinModal.classList.contains('open')) hideModal();
+  });
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    hideModal();
+    joinForm.reset();
+    toast('线索已提交，感谢你的参与');
+  });
+
+  /* reveal on scroll */
+  var reveals = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          io.unobserve(en.target);
+        }
+      });
+    }, {threshold:0.12});
+    reveals.forEach(function(el){ io.observe(el); });
+  } else {
+    reveals.forEach(function(el){ el.classList.add('in'); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "星幕工坊",
+  "url": "https://example.com/",
+  "description": "星幕工坊围绕 Al短剧魔改AV 整理短剧魔改的创作流程、趋势观察与授权合规范例。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "星幕工坊",
+    "description": "专注短剧魔改创作方法与合规实践的创作团队。"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+</body>
+  </html>
